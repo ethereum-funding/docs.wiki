@@ -8,3 +8,5 @@ Initially this will be for links to external resources.
 - **Dash** Budget Vote Proposal Tracker
 - **Monero** Funding Forum System
 - **Zcash** Foundation Grants
+
+["Lemonade Stand" - A handy guide to financial support for open source](https://github.com/nayafia/lemonade-stand) by Nadia Eghbal
